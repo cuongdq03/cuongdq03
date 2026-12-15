@@ -46,7 +46,7 @@
   <!-- Stars -->
   <rect x="680" y="105" width="185" height="100" rx="14" fill="#161b22" stroke="#30363d"/>
   <text x="700" y="135" class="label">TOTAL STARS</text>
-  <text x="700" y="175" class="value">11</text>
+  <text x="700" y="175" class="value">12</text>
 
   <!-- Skills -->
   <text x="450" y="245" text-anchor="middle" class="subtitle">NETWORK ENGINEERING • CYBER SECURITY • LINUX • PYTHON</text>
